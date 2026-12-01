@@ -24,8 +24,8 @@ importers:
         specifier: ^4.6.0
         version: 4.6.0
       '@jupyterlab/mainmenu':
-        specifier: ^4.5.7
-        version: 4.5.7(react@18.3.1)
+        specifier: ^4.6.6
+        version: 4.6.6(react@18.3.1)
       '@jupyterlab/notebook':
         specifier: ^4.5.7
         version: 4.5.7(supports-color@8.1.1)
@@ -1043,8 +1043,14 @@ packages:
   '@jupyter/react-components@0.16.7':
     resolution: {integrity: sha512-BKIPkJ9V011uhtdq1xBOu2M3up59CqsRbDS4aq8XhnHR4pwqfRV6k6irE5YBOETCoIwWZZ5RZO+cJcZ3DcsT5A==}
 
+  '@jupyter/react-components@0.17.1':
+    resolution: {integrity: sha512-ZbXUnCUu4lhQDzxklac++P3LkqKkovb7NSoMOFEU2r+v+GZyhR/rOo6DP0IC/DauhtYjbrTodvGvqgWPoLCXjQ==}
+
   '@jupyter/web-components@0.16.7':
     resolution: {integrity: sha512-1a8awgvvP9J9pCV5vBRuQxdBk29764qiMJsJYEndrWH3cB/FlaO+sZIBm4OTf56Eqdgl8R3/ZSLM1+3mgXOkPg==}
+
+  '@jupyter/web-components@0.17.1':
+    resolution: {integrity: sha512-f+cJGGkfhQ7Y0dk3BntllEiLHsyY3abrTZuWg3eDiLKkm/B5pjboIPKMklv37XJOmVD7xd3YiT9g8G8/yoCwnQ==}
 
   '@jupyter/ydoc@3.4.1':
     resolution: {integrity: sha512-2LQN1suMChQRpU7cynksYdcyHuas1yqJmZ4LF5kBNv91Eoe6USPIWwk8Rju4ZmKmLXPIh4QwfU27JGTbBBeK3w==}
@@ -1060,6 +1066,9 @@ packages:
 
   '@jupyterlab/apputils@4.7.1':
     resolution: {integrity: sha512-pJU0RaYzPF8pmoCqMIoM5764lEcQ8gE/3I85nGSeDk15xkVCyWNtMg7wnt6x0U4+II9UUp6dGu8ZRPHr0l+uww==}
+
+  '@jupyterlab/apputils@4.7.6':
+    resolution: {integrity: sha512-HGSxRV/ytDR9zPofR7bENKkWyqxV/w48xN2ctc1c7HKorkVvPSPv4XE8E1fT6R8vVV0YAqgrdi4MRiAi6cJGxQ==}
 
   '@jupyterlab/attachments@4.5.7':
     resolution: {integrity: sha512-SjGeRird6naaHBzZmA1Kw3YQdV8YqDYolkE5y8Ai1aCdQ3NX9yZOylisYa0iMoCD0saQjVUwY7S8EFEK2rBH9A==}
@@ -1086,6 +1095,9 @@ packages:
   '@jupyterlab/coreutils@6.6.4':
     resolution: {integrity: sha512-s787EqSgqtwTwhn/oQYOF/uveX4A/A1QlkXw/WD9iYNTfiIfwYtXkVo4uL2VopHWp+17Ikg4OqIbkqOfd/eeMQ==}
 
+  '@jupyterlab/coreutils@6.6.6':
+    resolution: {integrity: sha512-spJGbZpXBYYlFeuB08Ym6AIJwPPFDW+rugRURiHtsyGUMOiHE6MyIfYyQbpE6vbqsPChBLw1zQ7PZ9R0mBC9mg==}
+
   '@jupyterlab/docmanager@4.5.7':
     resolution: {integrity: sha512-2GSM6UCgLNKEHP/9Xe64aQlwpeXp7Y7AHOMOfp5jVg4oKj5m3g+4UM3bGGOpeRYxtUQ/SzfiQIXUiwhnnS12Kw==}
 
@@ -1104,8 +1116,8 @@ packages:
   '@jupyterlab/lsp@4.5.7':
     resolution: {integrity: sha512-t3qw0tK+jFhcTNnhQ4mEuJoFYFDi5uA1kcBDhGzBMQewBLsrynx4P7udH1wlchQGzcGT39IcbUPnAX44qu/GYg==}
 
-  '@jupyterlab/mainmenu@4.5.7':
-    resolution: {integrity: sha512-3alUMAefJeWnti3/DOz3edkyC1D8pz5rOiLNc/m6pSirPQqDqbI7AYYff0dS82leJwvTGsryiteNV+2/GFuhBA==}
+  '@jupyterlab/mainmenu@4.6.6':
+    resolution: {integrity: sha512-hf5U1EpfDtPD+FWgWJrNpsVG8nMUtxBVlDQJHWQyoq/ANQDuNXeHuP/A/PlWVBTI3QJ+tj5kwlP2Tpmk29MBOw==}
 
   '@jupyterlab/markedparser-extension@4.5.7':
     resolution: {integrity: sha512-kHukLhY6B8DmW8KPGwrzcT1oUEhv+2J/yySv0CEyO/RwblRumeIe/t4YX1gy6r0tJm/vvTeCFJ0xYIxDeFsh8w==}
@@ -1122,6 +1134,9 @@ packages:
   '@jupyterlab/nbformat@4.6.4':
     resolution: {integrity: sha512-p0oIcD2Ok4nh6qAxehVNjNjzzlKgkCxF4cNId1mVd0xf/glh+xXLJLhBkel8hI5yqVY07AUuu1izZge2XF6Rcg==}
 
+  '@jupyterlab/nbformat@4.6.6':
+    resolution: {integrity: sha512-S8XID2kQi01gIEz1gD+wixPmv0mPmOQeTVlKmye/Esyj8oa2wUCTFORAQLvM3YaBjqbPNVlpAR6svAXqLjL3zg==}
+
   '@jupyterlab/notebook@4.5.7':
     resolution: {integrity: sha512-n1glifb1DmVwguiP/u/jNrtkoA64DOpbjV2wwWonaKNL2GNSI7cTc/YpeA0vqsJ52eFuI5V2veqlaEc2tT+wGQ==}
 
@@ -1130,6 +1145,9 @@ packages:
 
   '@jupyterlab/observables@5.6.1':
     resolution: {integrity: sha512-WB9N5WEZxwPLh5ttTBTp5QSFiKh+jv1wo/AgH9fAP/HtLLkcZne7j5eKF7XOjOhSjlAyrIiOhJ0o/vzEYvA+6Q==}
+
+  '@jupyterlab/observables@5.6.6':
+    resolution: {integrity: sha512-rPg4smow4BesdhiDTE5fm27deFeS3vSw+A1C1dyXgJCASzL7J+M+jFIOQGZEqkkxWCqRJG08j9WFo5RYRFuDhA==}
 
   '@jupyterlab/outputarea@4.5.7':
     resolution: {integrity: sha512-0wbpPu/1ptT88sceZEoa3MelvicMRusiS0MHst43Vtgy0jYNXXtEjyz6v7PIht3jBp0MvT7uS0RFvXwdx6FbZA==}
@@ -1140,11 +1158,17 @@ packages:
   '@jupyterlab/rendermime-interfaces@3.14.1':
     resolution: {integrity: sha512-h2NK52OUqLyUHABCZbLXS1C5mXyJG60ptxn4D4hAAw5rNvYEkp7Bt6xVaEJZY6GMf073lvVX11sVIQcdBAi3zA==}
 
+  '@jupyterlab/rendermime-interfaces@3.14.6':
+    resolution: {integrity: sha512-WvSDIMz/19moQkIwj51xm7WMHPue53N1VU2/69jxoTCaiVofdCKK+Ota6qOGJyqdrXKxjjQv8lT00et9hdq2nA==}
+
   '@jupyterlab/rendermime@4.5.7':
     resolution: {integrity: sha512-Ho3+I5ffyoxpz920b1rMdyBUOijF6mN9IOXSOSQ1QhxPoDp46Dh+tG4E4XGJK3pufVCnVpf9iVamQqihEZCSjQ==}
 
   '@jupyterlab/services@7.6.4':
     resolution: {integrity: sha512-4phhiMy1vVpSOOtHyWKiBWzIZQ5rEbImgtKnqhR3cWUbZ2TW0Pwow9VFvkwSO0PMdoTcUn+KMIimJimuJdMZiQ==}
+
+  '@jupyterlab/services@7.6.6':
+    resolution: {integrity: sha512-EhjaH69qdWA7HfyM84kIjvE1o0vy1xELMfchGQ+NMgEWhzs4vVgkyazLVCrUM5XCy0cNJ/UcvwUGp/vlco/61Q==}
 
   '@jupyterlab/settingregistry@4.5.7':
     resolution: {integrity: sha512-/963vi9nZUHlBXyOFNff49iNTBdSN5z55RNWY96NwM6cjXSJ1XhKx4jgFbQBFLhQfyf/CyKUY+qIJkdVESdjxQ==}
@@ -1161,6 +1185,11 @@ packages:
     peerDependencies:
       react: '>=16'
 
+  '@jupyterlab/settingregistry@4.6.6':
+    resolution: {integrity: sha512-Kf00zjUFX3nZHD3PAdEqkT3heNgbTkVj4iV1ReF9bgr6F2B2fHA9+4qCq2ACEyk5nKut0e6UtcI+d8CNiuQTRQ==}
+    peerDependencies:
+      react: '>=16'
+
   '@jupyterlab/statedb@4.5.7':
     resolution: {integrity: sha512-ZTrvzC0Y8uTghzfZO1K3lvFGSvUw/evZeQqoR3qbJs/zSs6P+6PQNnrlDqnzFN9IoB85rq9L0fIS/oA7vsVDUw==}
 
@@ -1170,11 +1199,17 @@ packages:
   '@jupyterlab/statedb@4.6.4':
     resolution: {integrity: sha512-BBXdGR3ykM5YEbA4B+MW7e31xEUVd3RCKRRZcQZ93BDMEzeukPVcbhDnB3sSk3mRC/KW131jAbdQmqH9SnHweg==}
 
+  '@jupyterlab/statedb@4.6.6':
+    resolution: {integrity: sha512-qsOJi3SXltZpuTpKVhi10KDxfzI+iNCtNRz7PcxNq/9zkot8ICbTGpVD7q9sPQk+RH7LGijEgTnkvG/5LKmt7Q==}
+
   '@jupyterlab/statusbar@4.5.7':
     resolution: {integrity: sha512-K7zTRi3o0fid/jE4QG9hwZwUz7oQpHmjrGlYIXx6OgkRV42cLbM3dZavsN4bYwFJEa1cDI7FVdx4YDTcDiCIzA==}
 
   '@jupyterlab/statusbar@4.6.1':
     resolution: {integrity: sha512-FbBExIpHFvm+OpoQ+h898VqBus4ffsdfbhfEagZvHwJtn+P2H7JxglrIzM9HXm4UhDpe6F9Ax8iVJ9aob9CViw==}
+
+  '@jupyterlab/statusbar@4.6.6':
+    resolution: {integrity: sha512-39clDg6F/nhwunYu2xuR0TydXagj85snh+i6hq8PlHYtoWR1Lwb7DzkG9S20urJNCiMw0Idfq8eJEXkkhCnBgQ==}
 
   '@jupyterlab/toc@6.5.7':
     resolution: {integrity: sha512-myFnpAaVh8T/BW8oRn2wBiKYcdPGiHgDPr8+vegUYH0C75Cl5/eXE1XAC5CZWBWraB1FSfKluvm0zVuNJY+oyw==}
@@ -1185,6 +1220,9 @@ packages:
   '@jupyterlab/translation@4.6.1':
     resolution: {integrity: sha512-8XF6sCWb2xxjF8TDTI9D9UW5mdCFGFx0sKqW4j/rRihXgdNYbR/d1p2V1zcCwBQpu0X0lmS0CEOFlLaKjZmHJA==}
 
+  '@jupyterlab/translation@4.6.6':
+    resolution: {integrity: sha512-FNg+8fEypvxAfUgoVH13gTyijS+tGMX9VdFplXNdY17gg2dyHUVkGOnULbEH0ENQ1rE8nhXT0KoI+CXWcyzKwg==}
+
   '@jupyterlab/ui-components@4.5.7':
     resolution: {integrity: sha512-S8N/+9bUYgvxxjA50Mbem0Sv/l+fWmMAh5oP/e+Svgi6NZYNTaXexIBWZTzs305KIYDKKIRDiW6SezTANEjLIA==}
     peerDependencies:
@@ -1192,6 +1230,11 @@ packages:
 
   '@jupyterlab/ui-components@4.6.1':
     resolution: {integrity: sha512-U5Qp/UzeYkGA/MjzMG9bpqqLl3QJ3XFJE/nJ/ayJaaWuzArFHUvCDmn9aT2RlQxvKT1eQnzjVeMDuaV0wdcc4A==}
+    peerDependencies:
+      react: ^18.2.0
+
+  '@jupyterlab/ui-components@4.6.6':
+    resolution: {integrity: sha512-io1DSqTrTFzn+ORrtX/zx37oQbAjtvP+1uiSfECrqca/JIhJumVfpn94ZN0ZtoNTgsaZI4g+9NwANbZ+ioaRHQ==}
     peerDependencies:
       react: ^18.2.0
 
@@ -6319,7 +6362,19 @@ snapshots:
       '@jupyter/web-components': 0.16.7
       react: 18.3.1
 
+  '@jupyter/react-components@0.17.1':
+    dependencies:
+      '@jupyter/web-components': 0.17.1
+      react: 18.3.1
+
   '@jupyter/web-components@0.16.7':
+    dependencies:
+      '@microsoft/fast-colors': 5.3.1
+      '@microsoft/fast-element': 1.14.0
+      '@microsoft/fast-foundation': 2.50.0
+      '@microsoft/fast-web-utilities': 5.4.1
+
+  '@jupyter/web-components@0.17.1':
     dependencies:
       '@microsoft/fast-colors': 5.3.1
       '@microsoft/fast-element': 1.14.0
@@ -6409,6 +6464,33 @@ snapshots:
       '@jupyterlab/statusbar': 4.6.1
       '@jupyterlab/translation': 4.6.1(react@18.3.1)
       '@jupyterlab/ui-components': 4.6.1(react@18.3.1)
+      '@lumino/algorithm': 2.0.4
+      '@lumino/commands': 2.3.3
+      '@lumino/coreutils': 2.2.2
+      '@lumino/disposable': 2.1.5
+      '@lumino/domutils': 2.0.4
+      '@lumino/messaging': 2.0.4
+      '@lumino/signaling': 2.1.5
+      '@lumino/virtualdom': 2.0.4
+      '@lumino/widgets': 2.8.0
+      '@types/react': 18.3.31
+      react: 18.3.1
+      sanitize-html: 2.12.1
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  '@jupyterlab/apputils@4.7.6':
+    dependencies:
+      '@jupyterlab/coreutils': 6.6.6
+      '@jupyterlab/observables': 5.6.6
+      '@jupyterlab/rendermime-interfaces': 3.14.6
+      '@jupyterlab/services': 7.6.6(react@18.3.1)
+      '@jupyterlab/settingregistry': 4.6.6(react@18.3.1)
+      '@jupyterlab/statedb': 4.6.6
+      '@jupyterlab/statusbar': 4.6.6
+      '@jupyterlab/translation': 4.6.6(react@18.3.1)
+      '@jupyterlab/ui-components': 4.6.6(react@18.3.1)
       '@lumino/algorithm': 2.0.4
       '@lumino/commands': 2.3.3
       '@lumino/coreutils': 2.2.2
@@ -6615,6 +6697,15 @@ snapshots:
       path-browserify: 1.0.1
       url-parse: 1.5.10
 
+  '@jupyterlab/coreutils@6.6.6':
+    dependencies:
+      '@lumino/coreutils': 2.2.2
+      '@lumino/disposable': 2.1.5
+      '@lumino/signaling': 2.1.5
+      minimist: 1.2.8
+      path-browserify: 1.0.1
+      url-parse: 1.5.10
+
   '@jupyterlab/docmanager@4.5.7':
     dependencies:
       '@jupyterlab/apputils': 4.6.7
@@ -6747,15 +6838,15 @@ snapshots:
       - react
       - utf-8-validate
 
-  '@jupyterlab/mainmenu@4.5.7(react@18.3.1)':
+  '@jupyterlab/mainmenu@4.6.6(react@18.3.1)':
     dependencies:
-      '@jupyterlab/apputils': 4.6.7
-      '@jupyterlab/translation': 4.5.7(react@18.3.1)
-      '@jupyterlab/ui-components': 4.5.7(react@18.3.1)
+      '@jupyterlab/apputils': 4.7.6
+      '@jupyterlab/translation': 4.6.6(react@18.3.1)
+      '@jupyterlab/ui-components': 4.6.6(react@18.3.1)
       '@lumino/algorithm': 2.0.4
       '@lumino/commands': 2.3.3
       '@lumino/coreutils': 2.2.2
-      '@lumino/widgets': 2.7.5
+      '@lumino/widgets': 2.8.0
     transitivePeerDependencies:
       - bufferutil
       - react
@@ -6799,6 +6890,10 @@ snapshots:
       '@lumino/coreutils': 2.2.2
 
   '@jupyterlab/nbformat@4.6.4':
+    dependencies:
+      '@lumino/coreutils': 2.2.2
+
+  '@jupyterlab/nbformat@4.6.6':
     dependencies:
       '@lumino/coreutils': 2.2.2
 
@@ -6857,6 +6952,14 @@ snapshots:
       '@lumino/messaging': 2.0.4
       '@lumino/signaling': 2.1.5
 
+  '@jupyterlab/observables@5.6.6':
+    dependencies:
+      '@lumino/algorithm': 2.0.4
+      '@lumino/coreutils': 2.2.2
+      '@lumino/disposable': 2.1.5
+      '@lumino/messaging': 2.0.4
+      '@lumino/signaling': 2.1.5
+
   '@jupyterlab/outputarea@4.5.7(react@18.3.1)':
     dependencies:
       '@jupyterlab/apputils': 4.7.1
@@ -6888,6 +6991,11 @@ snapshots:
       '@lumino/coreutils': 2.2.2
       '@lumino/widgets': 2.8.0
 
+  '@jupyterlab/rendermime-interfaces@3.14.6':
+    dependencies:
+      '@lumino/coreutils': 2.2.2
+      '@lumino/widgets': 2.8.0
+
   '@jupyterlab/rendermime@4.5.7(react@18.3.1)':
     dependencies:
       '@jupyterlab/apputils': 4.6.7
@@ -6914,6 +7022,24 @@ snapshots:
       '@jupyterlab/nbformat': 4.6.4
       '@jupyterlab/settingregistry': 4.6.4(react@18.3.1)
       '@jupyterlab/statedb': 4.6.4
+      '@lumino/coreutils': 2.2.2
+      '@lumino/disposable': 2.1.5
+      '@lumino/polling': 2.1.5
+      '@lumino/properties': 2.0.4
+      '@lumino/signaling': 2.1.5
+      ws: 8.21.0
+    transitivePeerDependencies:
+      - bufferutil
+      - react
+      - utf-8-validate
+
+  '@jupyterlab/services@7.6.6(react@18.3.1)':
+    dependencies:
+      '@jupyter/ydoc': 4.0.0
+      '@jupyterlab/coreutils': 6.6.6
+      '@jupyterlab/nbformat': 4.6.6
+      '@jupyterlab/settingregistry': 4.6.6(react@18.3.1)
+      '@jupyterlab/statedb': 4.6.6
       '@lumino/coreutils': 2.2.2
       '@lumino/disposable': 2.1.5
       '@lumino/polling': 2.1.5
@@ -6964,6 +7090,19 @@ snapshots:
       json5: 2.2.3
       react: 18.3.1
 
+  '@jupyterlab/settingregistry@4.6.6(react@18.3.1)':
+    dependencies:
+      '@jupyterlab/nbformat': 4.6.6
+      '@jupyterlab/statedb': 4.6.6
+      '@lumino/commands': 2.3.3
+      '@lumino/coreutils': 2.2.2
+      '@lumino/disposable': 2.1.5
+      '@lumino/signaling': 2.1.5
+      '@rjsf/utils': 5.24.13(react@18.3.1)
+      ajv: 8.20.0
+      json5: 2.2.3
+      react: 18.3.1
+
   '@jupyterlab/statedb@4.5.7':
     dependencies:
       '@lumino/commands': 2.3.3
@@ -6988,6 +7127,14 @@ snapshots:
       '@lumino/properties': 2.0.4
       '@lumino/signaling': 2.1.5
 
+  '@jupyterlab/statedb@4.6.6':
+    dependencies:
+      '@lumino/commands': 2.3.3
+      '@lumino/coreutils': 2.2.2
+      '@lumino/disposable': 2.1.5
+      '@lumino/properties': 2.0.4
+      '@lumino/signaling': 2.1.5
+
   '@jupyterlab/statusbar@4.5.7':
     dependencies:
       '@jupyterlab/ui-components': 4.5.7(react@18.3.1)
@@ -7005,6 +7152,20 @@ snapshots:
   '@jupyterlab/statusbar@4.6.1':
     dependencies:
       '@jupyterlab/ui-components': 4.6.1(react@18.3.1)
+      '@lumino/algorithm': 2.0.4
+      '@lumino/coreutils': 2.2.2
+      '@lumino/disposable': 2.1.5
+      '@lumino/messaging': 2.0.4
+      '@lumino/signaling': 2.1.5
+      '@lumino/widgets': 2.8.0
+      react: 18.3.1
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  '@jupyterlab/statusbar@4.6.6':
+    dependencies:
+      '@jupyterlab/ui-components': 4.6.6(react@18.3.1)
       '@lumino/algorithm': 2.0.4
       '@lumino/coreutils': 2.2.2
       '@lumino/disposable': 2.1.5
@@ -7061,6 +7222,18 @@ snapshots:
       - react
       - utf-8-validate
 
+  '@jupyterlab/translation@4.6.6(react@18.3.1)':
+    dependencies:
+      '@jupyterlab/coreutils': 6.6.6
+      '@jupyterlab/rendermime-interfaces': 3.14.6
+      '@jupyterlab/services': 7.6.6(react@18.3.1)
+      '@jupyterlab/statedb': 4.6.6
+      '@lumino/coreutils': 2.2.2
+    transitivePeerDependencies:
+      - bufferutil
+      - react
+      - utf-8-validate
+
   '@jupyterlab/ui-components@4.5.7(react@18.3.1)':
     dependencies:
       '@jupyter/react-components': 0.16.7
@@ -7096,6 +7269,33 @@ snapshots:
       '@jupyterlab/observables': 5.6.1
       '@jupyterlab/rendermime-interfaces': 3.14.1
       '@jupyterlab/translation': 4.6.1(react@18.3.1)
+      '@lumino/algorithm': 2.0.4
+      '@lumino/commands': 2.3.3
+      '@lumino/coreutils': 2.2.2
+      '@lumino/disposable': 2.1.5
+      '@lumino/messaging': 2.0.4
+      '@lumino/polling': 2.1.5
+      '@lumino/properties': 2.0.4
+      '@lumino/signaling': 2.1.5
+      '@lumino/virtualdom': 2.0.4
+      '@lumino/widgets': 2.8.0
+      '@rjsf/core': 5.24.13(@rjsf/utils@5.24.13(react@18.3.1))(react@18.3.1)
+      '@rjsf/utils': 5.24.13(react@18.3.1)
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+      typestyle: 2.4.0
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  '@jupyterlab/ui-components@4.6.6(react@18.3.1)':
+    dependencies:
+      '@jupyter/react-components': 0.17.1
+      '@jupyter/web-components': 0.17.1
+      '@jupyterlab/coreutils': 6.6.6
+      '@jupyterlab/observables': 5.6.6
+      '@jupyterlab/rendermime-interfaces': 3.14.6
+      '@jupyterlab/translation': 4.6.6(react@18.3.1)
       '@lumino/algorithm': 2.0.4
       '@lumino/commands': 2.3.3
       '@lumino/coreutils': 2.2.2
