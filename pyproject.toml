@@ -2,7 +2,7 @@
 requires = [
     "hatchling",
     "hatch-js",
-    "jupyterlab>=4,<5",
+    "jupyter-builder>=1.2.3,<2",
 ]
 build-backend = "hatchling.build"
 
@@ -53,7 +53,9 @@ develop = [
     "codespell",
     "hatch-js",
     "hatchling",
+    "jupyter-builder>=1.2.3,<2",
     "mdformat",
+    "mdformat-myst",
     "mdformat-tables>=1",
     "jupyterlab>=4,<5",
     "pytest",
@@ -76,6 +78,10 @@ current_version = "0.5.3"
 commit = true
 tag = true
 commit_args = "-s"
+pre_commit_hooks = [
+    "pnpm --dir js install --lockfile-only --no-frozen-lockfile --ignore-scripts",
+    "git add js/pnpm-lock.yaml",
+]
 
 [[tool.bumpversion.files]]
 filename = "jupyterlab_templates/__init__.py"
@@ -100,7 +106,7 @@ replace = "jupyterlab_templates=={new_version}"
 [tool.coverage.run]
 branch = true
 omit = [
-    "jupyterlab_templates/tests/integration/",
+    "jupyterlab_templates/tests/integration/*",
 ]
 
 [tool.coverage.report]
