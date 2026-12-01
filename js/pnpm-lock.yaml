@@ -55,8 +55,8 @@ importers:
         specifier: ^7.29.5
         version: 7.29.5(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)
       '@jupyterlab/builder':
-        specifier: ^4.5.7
-        version: 4.5.7(postcss@8.5.15)
+        specifier: ^4.5.11
+        version: 4.5.11(postcss@8.5.15)
       babel-jest:
         specifier: ^30.4.1
         version: 30.4.1(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)
@@ -1064,8 +1064,8 @@ packages:
   '@jupyterlab/attachments@4.5.7':
     resolution: {integrity: sha512-SjGeRird6naaHBzZmA1Kw3YQdV8YqDYolkE5y8Ai1aCdQ3NX9yZOylisYa0iMoCD0saQjVUwY7S8EFEK2rBH9A==}
 
-  '@jupyterlab/builder@4.5.7':
-    resolution: {integrity: sha512-lJnw/mXpo7T5QmFZm5IyD7gEEyi9lHIXKRPtWYU4TsJ4V7JIYh7FeTi9gMzZGuG3ezG/IWIKk3/KX/vEKeBE/g==}
+  '@jupyterlab/builder@4.5.11':
+    resolution: {integrity: sha512-b8LdyPZ4O9EoaG4pjZ/9swn9aDpkxo7VHIxNJc+zXPP60UaOkQI+3N/9GpCWR1i2kWtrHUlZojYcInZVPbRRog==}
     hasBin: true
 
   '@jupyterlab/cells@4.5.7':
@@ -1546,9 +1546,6 @@ packages:
   '@types/react@18.3.31':
     resolution: {integrity: sha512-vfEqpXTvwT91yhmwdfouStN2hSKwTvyRs8qpLfADyrq/kxDw0hZM7Wk9Ug1FELj8hIby+S/+kQCSRFF32nv2Qw==}
 
-  '@types/source-list-map@0.1.6':
-    resolution: {integrity: sha512-5JcVt1u5HDmlXkwOD2nslZVllBBc7HDuOICfiZah2Z0is8M8g+ddAEawbmd3VjedfDHBzxCaXLs07QEmb7y54g==}
-
   '@types/stack-utils@2.0.3':
     resolution: {integrity: sha512-9aEbYZ3TbYMznPdcdr3SmIrLXwC/AKZXQeCf9Pgao5CKb8CyHuEX5jzWPTkvregvhRJHcpRO6BFoGW9ycaOkYw==}
 
@@ -1557,9 +1554,6 @@ packages:
 
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
-
-  '@types/webpack-sources@0.1.12':
-    resolution: {integrity: sha512-+vRVqE3LzMLLVPgZHUeI8k1YmvgEky+MOir5fQhKvFxpB8uZ0CFnGqxkRAmf8jvNhUBQzhuGZpIMNWZDeEyDIA==}
 
   '@types/yargs-parser@21.0.3':
     resolution: {integrity: sha512-I4q9QU9MQv4oEOz4tAHJtNz1cwuLxn2F3xcc2iV5WdqLPpUnj30aUuxt1mAxYTG+oe8CZMV/+6rU4S4gRDzqtQ==}
@@ -3626,12 +3620,15 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  license-webpack-plugin@2.3.21:
-    resolution: {integrity: sha512-rVaYU9TddZN3ao8M/0PrRSCdTp2EW6VQymlgsuScld1vef0Ou7fALx3ePe83KLP3xAEDcPK5fkqUVqGBnbz1zQ==}
+  license-webpack-plugin@4.0.2:
+    resolution: {integrity: sha512-771TFWFD70G1wLTC4oU2Cw4qvtmNrIw+wRvBtn+okgHl7slJVi7zfNcdmqDL72BojM30VNJ2UHylr1o77U37Jw==}
     peerDependencies:
       webpack: '*'
+      webpack-sources: '*'
     peerDependenciesMeta:
       webpack:
+        optional: true
+      webpack-sources:
         optional: true
 
   lilconfig@2.1.0:
@@ -4361,9 +4358,6 @@ packages:
     resolution: {integrity: sha512-ZA6oR3T/pEyuqwMgAKT0/hAv8oAXckzbkmR0UkUosQ+Mc4RxGoJkRmwHgHufaenlyAgE1Mxgpdcrf75y6XcnDg==}
     engines: {node: '>=14.16'}
 
-  source-list-map@2.0.1:
-    resolution: {integrity: sha512-qnQ7gVMxGNxsiL4lEuJwe/To8UnK7fAnmbGEEH8RpLouuKbeEm0lhbQVFIrNSuB+G7tVrAlVsZgETT5nljf+Iw==}
-
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
@@ -4826,9 +4820,6 @@ packages:
   webpack-merge@5.10.0:
     resolution: {integrity: sha512-+4zXKdx7UnO+1jaN4l2lHVD+mFvnlZQP/6ljaJVb4SZiwIKeUnrT5l0gkT8z+n4hKpC+jpOv6O9R+gLtag7pSA==}
     engines: {node: '>=10.0.0'}
-
-  webpack-sources@1.4.3:
-    resolution: {integrity: sha512-lgTS3Xhv1lCOKo7SA5TjKXMjpSM4sBjNV5+q2bqesbSPs5FjGmU6jjtBSkX9b4qW87vDIsCIlUPOEhbZrMdjeQ==}
 
   webpack-sources@3.4.1:
     resolution: {integrity: sha512-eACpxRN02yaawnt+uUNIF7Qje6A9zArxBbcAJjK1PK3S9Ycg5jIuJ8pW4q8EMnwNZCEGltcjkRx1QzOxOkKD8A==}
@@ -6438,7 +6429,7 @@ snapshots:
       - react
       - utf-8-validate
 
-  '@jupyterlab/builder@4.5.7(postcss@8.5.15)':
+  '@jupyterlab/builder@4.5.11(postcss@8.5.15)':
     dependencies:
       '@lumino/algorithm': 2.0.4
       '@lumino/application': 2.4.8
@@ -6451,14 +6442,14 @@ snapshots:
       '@lumino/properties': 2.0.4
       '@lumino/signaling': 2.1.5
       '@lumino/virtualdom': 2.0.4
-      '@lumino/widgets': 2.7.5
+      '@lumino/widgets': 2.8.0
       ajv: 8.20.0
       commander: 9.5.0
       css-loader: 6.11.0(webpack@5.76.1)
       duplicate-package-checker-webpack-plugin: 3.0.0
       fs-extra: 10.1.0
       glob: 7.1.7
-      license-webpack-plugin: 2.3.21(webpack@5.76.1)
+      license-webpack-plugin: 4.0.2(webpack@5.76.1)
       mini-css-extract-plugin: 2.10.2(webpack@5.76.1)
       mini-svg-data-uri: 1.4.4
       path-browserify: 1.0.1
@@ -6470,6 +6461,7 @@ snapshots:
       webpack: 5.76.1(postcss@8.5.15)(webpack-cli@5.1.4)
       webpack-cli: 5.1.4(webpack@5.76.1)
       webpack-merge: 5.10.0
+      webpack-sources: 3.4.1
       worker-loader: 3.0.8(webpack@5.76.1)
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -7592,20 +7584,12 @@ snapshots:
       '@types/prop-types': 15.7.15
       csstype: 3.2.3
 
-  '@types/source-list-map@0.1.6': {}
-
   '@types/stack-utils@2.0.3': {}
 
   '@types/tough-cookie@4.0.5': {}
 
   '@types/trusted-types@2.0.7':
     optional: true
-
-  '@types/webpack-sources@0.1.12':
-    dependencies:
-      '@types/node': 25.9.1
-      '@types/source-list-map': 0.1.6
-      source-map: 0.6.1
 
   '@types/yargs-parser@21.0.3': {}
 
@@ -10118,10 +10102,9 @@ snapshots:
     dependencies:
       isomorphic.js: 0.2.5
 
-  license-webpack-plugin@2.3.21(webpack@5.76.1):
+  license-webpack-plugin@4.0.2(webpack@5.76.1):
     dependencies:
-      '@types/webpack-sources': 0.1.12
-      webpack-sources: 1.4.3
+      webpack-sources: 3.4.1
     optionalDependencies:
       webpack: 5.76.1(postcss@8.5.15)(webpack-cli@5.1.4)
 
@@ -10845,8 +10828,6 @@ snapshots:
 
   slash@5.1.0: {}
 
-  source-list-map@2.0.1: {}
-
   source-map-js@1.2.2: {}
 
   source-map-loader@1.0.2(webpack@5.76.1):
@@ -11314,11 +11295,6 @@ snapshots:
       clone-deep: 4.0.1
       flat: 5.0.2
       wildcard: 2.0.1
-
-  webpack-sources@1.4.3:
-    dependencies:
-      source-list-map: 2.0.1
-      source-map: 0.6.1
 
   webpack-sources@3.4.1: {}
 
