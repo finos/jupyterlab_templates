@@ -47,11 +47,11 @@
   "dependencies": {
     "@jupyterlab/application": "^4.6.4",
     "@jupyterlab/apputils": "^4.7.4",
-    "@jupyterlab/filebrowser": "^4.5.7",
-    "@jupyterlab/launcher": "^4.6.0",
-    "@jupyterlab/mainmenu": "^4.5.7",
+    "@jupyterlab/filebrowser": "^4.6.6",
+    "@jupyterlab/launcher": "^4.6.6",
+    "@jupyterlab/mainmenu": "^4.6.6",
     "@jupyterlab/notebook": "^4.6.4",
-    "@jupyterlab/services": "^7.6.4",
+    "@jupyterlab/services": "^7.6.6",
     "@lumino/disposable": "^2.1.6",
     "@tree-finder/base": "^1.0.4",
     "requests-helper": "^0.1.5"
@@ -71,7 +71,7 @@
     "jest-junit": "^17.0.0",
     "jest-transform-css": "^6.0.3",
     "mkdirp": "^3.0.1",
-    "oxfmt": "^0.74.0",
+    "oxfmt": "^0.80.0",
     "oxlint": "^1.89.0",
     "rimraf": "^6.1.4",
     "style-loader": "^4.0.0"
