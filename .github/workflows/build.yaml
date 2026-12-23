@@ -34,14 +34,14 @@ jobs:
           persist-credentials: false
 
       - name: Setup Python
-        uses: actions-ext/python/setup@c7ef9cbf13bc854a8d1422e9f8c6ee7a7ce1b911
+        uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
         with:
           version: "3.11"
 
       - name: Setup Node.js
-        uses: actions-ext/node/setup@8bcebee998923fcc26f5854b4fd05ea378b58262
+        uses: actions-ext/node/setup@a5bad9410656f6e9bc4f506269d33e827d0e8b58
         with:
-          version: 22.x
+          version: 24.x
 
       - name: Install dependencies
         run: make develop
@@ -79,12 +79,12 @@ jobs:
         run: make dist
 
       - name: Test wheel
-        uses: actions-ext/python/test-wheel@c7ef9cbf13bc854a8d1422e9f8c6ee7a7ce1b911
+        uses: actions-ext/python/test-wheel@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
         with:
           module: jupyterlab_templates
 
       - name: Test source distribution
-        uses: actions-ext/python/test-sdist@c7ef9cbf13bc854a8d1422e9f8c6ee7a7ce1b911
+        uses: actions-ext/python/test-sdist@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
         with:
           module: jupyterlab_templates
 

@@ -72,7 +72,7 @@
     "jest-transform-css": "^6.0.3",
     "mkdirp": "^3.0.1",
     "oxfmt": "^0.80.0",
-    "oxlint": "^1.89.0",
+    "oxlint": "^1.95.0",
     "rimraf": "^6.1.4",
     "style-loader": "^4.0.0"
   }
