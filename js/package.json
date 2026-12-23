@@ -45,23 +45,23 @@
     "test": "jest --coverage --collectCoverageFrom=src/*.{js}"
   },
   "dependencies": {
-    "@jupyterlab/application": "^4.6.4",
-    "@jupyterlab/apputils": "^4.7.4",
-    "@jupyterlab/filebrowser": "^4.6.6",
-    "@jupyterlab/launcher": "^4.6.6",
-    "@jupyterlab/mainmenu": "^4.6.6",
-    "@jupyterlab/notebook": "^4.6.4",
-    "@jupyterlab/services": "^7.6.6",
+    "@jupyterlab/application": "^4.7.0",
+    "@jupyterlab/apputils": "^4.8.0",
+    "@jupyterlab/filebrowser": "^4.7.0",
+    "@jupyterlab/launcher": "^4.7.0",
+    "@jupyterlab/mainmenu": "^4.7.0",
+    "@jupyterlab/notebook": "^4.7.0",
+    "@jupyterlab/services": "^7.7.0",
     "@lumino/disposable": "^2.1.6",
     "@tree-finder/base": "^1.0.4",
     "requests-helper": "^0.1.5"
   },
   "devDependencies": {
-    "@babel/cli": "^8.0.6",
-    "@babel/core": "^8.0.9",
-    "@babel/preset-env": "^8.0.7",
-    "@jupyter/builder": "^1.2.3",
-    "@jupyterlab/core-meta": "^4.6.4",
+    "@babel/cli": "^8.1.8",
+    "@babel/core": "^8.1.8",
+    "@babel/preset-env": "^8.1.5",
+    "@jupyter/builder": "^1.4.0",
+    "@jupyterlab/core-meta": "^4.7.0",
     "babel-jest": "^30.5.2",
     "cpy-cli": "^7.0.0",
     "css-loader": "^7.1.5",
@@ -71,9 +71,9 @@
     "jest-junit": "^17.0.0",
     "jest-transform-css": "^6.0.3",
     "mkdirp": "^3.0.1",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "rimraf": "^6.1.4",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "rimraf": "^6.1.5",
     "style-loader": "^4.0.0"
   }
 }
