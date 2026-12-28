@@ -20,11 +20,13 @@ concurrency:
 
 permissions:
   contents: read
-  checks: write
-  pull-requests: write
 
 jobs:
   build:
+    permissions:
+      contents: read
+      checks: write
+      pull-requests: write
     runs-on: ubuntu-24.04
 
     steps:
@@ -34,12 +36,12 @@ jobs:
           persist-credentials: false
 
       - name: Setup Python
-        uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
+        uses: actions-ext/python/setup@bf990e4d74d241214e633019febd122150d7d679
         with:
           version: "3.11"
 
       - name: Setup Node.js
-        uses: actions-ext/node/setup@a5bad9410656f6e9bc4f506269d33e827d0e8b58
+        uses: actions-ext/node/setup@90184f27636e3c5b8c420cdf97471ff7749166dc
         with:
           version: 24.x
 
@@ -71,7 +73,7 @@ jobs:
           files: '**/junit.xml'
 
       - name: Upload coverage
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5  # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32  # v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
 
@@ -79,12 +81,12 @@ jobs:
         run: make dist
 
       - name: Test wheel
-        uses: actions-ext/python/test-wheel@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
+        uses: actions-ext/python/test-wheel@bf990e4d74d241214e633019febd122150d7d679
         with:
           module: jupyterlab_templates
 
       - name: Test source distribution
-        uses: actions-ext/python/test-sdist@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
+        uses: actions-ext/python/test-sdist@bf990e4d74d241214e633019febd122150d7d679
         with:
           module: jupyterlab_templates
 
