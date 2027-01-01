@@ -57,10 +57,10 @@
     "requests-helper": "^0.1.5"
   },
   "devDependencies": {
-    "@babel/cli": "^8.0.6",
-    "@babel/core": "^8.0.9",
-    "@babel/preset-env": "^8.0.7",
-    "@jupyter/builder": "^1.2.3",
+    "@babel/cli": "^8.1.8",
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
+    "@jupyter/builder": "^1.4.0",
     "@jupyterlab/core-meta": "^4.6.4",
     "babel-jest": "^30.5.2",
     "cpy-cli": "^7.0.0",
@@ -71,9 +71,9 @@
     "jest-junit": "^17.0.0",
     "jest-transform-css": "^6.0.3",
     "mkdirp": "^3.0.1",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "rimraf": "^6.1.4",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "rimraf": "^6.1.6",
     "style-loader": "^4.0.0"
   }
 }
